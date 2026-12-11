@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Casa MX | Soluciones Inmobiliarias, Infonavit e Inversión</title>
+    <meta name="description" content="Compramos, regularizamos y remodelamos propiedades con problemas de crédito Infonavit en CDMX y Área Metropolitana. Soluciones rápidas y seguras.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B192C',      // Azul marino profundo
+                            primary: '#1E3E62',   // Azul corporativo
+                            accent: '#FF6500',    // Naranja vibrante de acción
+                            accentHover: '#E05900',
+                            light: '#F8FAFC',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(11, 25, 44, 0.92) 0%, rgba(30, 62, 98, 0.85) 100%), 
+                        url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+
+    <!-- NAVBAR -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-brand-accent flex items-center justify-center text-white font-extrabold text-xl shadow-md">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-extrabold text-brand-dark tracking-tight">Tu Casa <span class="text-brand-accent">MX</span></span>
+                        <span class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400 -mt-1">Soluciones Patrimoniales</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                    <a href="#inicio" class="hover:text-brand-accent transition">Inicio</a>
+                    <a href="#nosotros" class="hover:text-brand-accent transition">Nosotros</a>
+                    <a href="#soluciones" class="hover:text-brand-accent transition">¿Tienes un inmueble?</a>
+                    <a href="#proceso" class="hover:text-brand-accent transition">Cómo funciona</a>
+                    <a href="#educacion" class="hover:text-brand-accent transition">Guía Infonavit</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://wa.me/525567968001?text=Hola%20Tu%20Casa%20MX,%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20sus%20soluciones%20inmobiliarias." target="_blank" class="bg-brand-accent hover:bg-brand-accentHover text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-md hover:shadow-lg transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>55 6796 8001</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-brand-dark text-2xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-3 shadow-lg">
+            <a href="#inicio" class="block py-2 text-base font-semibold text-slate-700 hover:text-brand-accent">Inicio</a>
+            <a href="#nosotros" class="block py-2 text-base font-semibold text-slate-700 hover:text-brand-accent">Nosotros</a>
+            <a href="#soluciones" class="block py-2 text-base font-semibold text-slate-700 hover:text-brand-accent">¿Tienes un inmueble?</a>
+            <a href="#proceso" class="block py-2 text-base font-semibold text-slate-700 hover:text-brand-accent">Cómo funciona</a>
+            <a href="#educacion" class="block py-2 text-base font-semibold text-slate-700 hover:text-brand-accent">Guía Infonavit</a>
+            <a href="https://wa.me/525567968001?text=Hola%20Tu%20Casa%20MX,%20necesito%20asesor%C3%ADa." target="_blank" class="block text-center bg-brand-accent text-white py-3 rounded-xl font-bold mt-4">
+                <i class="fa-brands fa-whatsapp mr-2"></i> Contactar por WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero-bg pt-32 pb-20 lg:pt-44 lg:pb-32 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-sm font-medium text-orange-300">
+                        <span class="w-2 h-2 rounded-full bg-brand-accent animate-ping"></span>
+                        Especialistas en vivienda de interés social y créditos Infonavit
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+                        Recuperamos valor y transformamos <span class="text-brand-accent">tu patrimonio</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-200 max-w-2xl leading-relaxed">
+                        ¿Tienes una propiedad con adeudos de Infonavit, problemas legales, deterioro o buscas vender rápido y sin complicaciones en CDMX y Área Metropolitana? Nosotros nos encargamos de todo.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#tienes-inmueble" class="bg-brand-accent hover:bg-brand-accentHover text-white px-8 py-4 rounded-xl font-bold text-center text-base shadow-lg shadow-orange-500/30 transition transform hover:-translate-y-0.5">
+                            Cotizar mi propiedad ahora
+                        </a>
+                        <a href="https://www.facebook.com/tu.casa.mx.5567968001" target="_blank" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white px-8 py-4 rounded-xl font-bold text-center text-base transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-facebook text-xl text-blue-400"></i>
+                            Visitar Facebook Oficial
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta flotante de métricas / confianza -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-8 shadow-2xl border border-slate-100">
+                        <h3 class="text-xl font-extrabold text-brand-dark mb-2">¿En qué situación está tu vivienda?</h3>
+                        <p class="text-sm text-slate-500 mb-6">Selecciona tu caso y recibe una propuesta formal sin compromiso:</p>
+                        
+                        <div class="space-y-3">
+                            <a href="https://wa.me/525567968001?text=Hola,%20tengo%20una%20casa%20con%20adeudo%20de%20Infonavit%20y%20quiero%20venderla." target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-brand-accent transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-orange-100 text-brand-accent flex items-center justify-center font-bold">
+                                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-brand-dark text-sm">Con adeudo Infonavit / Fovissste</h4>
+                                        <p class="text-xs text-slate-500">Liquidamos tu deuda y te pagamos diferencia</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-400 group-hover:text-brand-accent"></i>
+                            </a>
+
+                            <a href="https://wa.me/525567968001?text=Hola,%20tengo%20una%20propiedad%20abandonada%20o%20por%20remodelar%20y%20quiero%20venderla." target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-brand-accent transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-blue-100 text-brand-primary flex items-center justify-center font-bold">
+                                        <i class="fa-solid fa-hammer"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-brand-dark text-sm">Casa abandonada o para remodelar</h4>
+                                        <p class="text-xs text-slate-500">Compramos en el estado físico actual</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-400 group-hover:text-brand-accent"></i>
+                            </a>
+
+                            <a href="https://wa.me/525567968001?text=Hola,%20busco%20comprar%20una%20casa%20remodelada%20con%20mi%20cr%C3%A9dito." target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-brand-accent transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold">
+                                        <i class="fa-solid fa-key"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-brand-dark text-sm">Busco comprar casa remodelada</h4>
+                                        <p class="text-xs text-slate-500">Viviendas listas para habitar y escriturar</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-400 group-hover:text-brand-accent"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BARRA DE INDICADORES -->
+    <section class="bg-brand-dark text-white py-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-accent">100%</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Transparencia ante Notario</div>
+                </div>
+                <div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-accent">CDMX y AM</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Cobertura Metropolitana</div>
+                </div>
+                <div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-accent">48 hrs</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Diagnóstico y oferta inicial</div>
+                </div>
+                <div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-accent">$0</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Costo por evaluación inicial</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOSOTROS / MISIÓN Y VISIÓN -->
+    <section id="nosotros" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-14 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Remodelación de vivienda Tu Casa MX" class="rounded-3xl shadow-xl object-cover w-full h-[430px]">
+                    <div class="absolute -bottom-6 -right-6 bg-brand-dark text-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs">
+                        <p class="text-sm font-semibold italic text-orange-300">“Damos una segunda vida a las viviendas de interés social para fortalecer el patrimonio de las familias mexicanas.”</p>
+                        <p class="text-xs text-slate-400 mt-2 font-bold">— Equipo Tu Casa MX</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <span class="text-brand-accent font-bold uppercase tracking-wider text-sm">Sobre Tu Casa MX</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">
+                        Rescatamos propiedades, resolvemos adeudos y creamos hogares dignos
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        En <strong>Tu Casa MX</strong> somos especialistas en la adquisición, saneamiento legal/financiero y remodelación integral de vivienda de interés social en la Ciudad de México y municipios conurbados.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Sabemos que un crédito hipotecario atrasado o una casa deteriorada puede convertirse en una carga pesada. Nuestro sistema permite liquidar pasivos ante Infonavit, regularizar servicios y entregar inmuebles renovados listos para nuevas familias.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 pt-4">
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-orange-100 text-brand-accent flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <h3 class="font-bold text-brand-dark mb-1">Nuestra Misión</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Brindar soluciones rápidas, legales y transparentes para propietarios con problemas de crédito y ofrecer viviendas remodeladas de alta calidad.</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-blue-100 text-brand-primary flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <h3 class="font-bold text-brand-dark mb-1">Transparencia Total</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Cada operación se respalda jurídicamente y ante Notario Público, garantizando certeza patrimonial en cada paso.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUCIONES / SERVICIOS -->
+    <section id="soluciones" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-accent font-bold uppercase tracking-wider text-sm">Nuestras Soluciones</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">¿Cómo podemos ayudarte hoy?</h2>
+                <p class="text-slate-500 mt-3">Atendemos tanto a propietarios que necesitan vender como a compradores e inversionistas patrimoniales.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="rounded-3xl p-8 border border-slate-200 hover:border-brand-accent hover:shadow-xl transition bg-white flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-orange-100 text-brand-accent flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-hand-holding-dollar"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">Compra Directa con Adeudos</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Si dejaste de pagar tu crédito Infonavit, tienes adeudos de predial, agua o mantenimiento, o simplemente necesitas liquidez inmediata, compramos tu casa y saneamos la deuda.
+                        </p>
+                    </div>
+                    <a href="#tienes-inmueble" class="text-brand-accent font-bold text-sm flex items-center gap-2 hover:gap-3 transition">
+                        Solicitar avalúo sin costo <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="rounded-3xl p-8 border border-slate-200 hover:border-brand-accent hover:shadow-xl transition bg-white flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-blue-100 text-brand-primary flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-paint-roller"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">Remodelación y Venta</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Transformamos departamentos y casas de interés social con acabados modernos, instalaciones renovadas y documentación en regla, listos para ejercerse con cualquier crédito hipotecario.
+                        </p>
+                    </div>
+                    <a href="https://www.facebook.com/tu.casa.mx.5567968001" target="_blank" class="text-brand-primary font-bold text-sm flex items-center gap-2 hover:gap-3 transition">
+                        Ver catálogo en Facebook <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="rounded-3xl p-8 border border-slate-200 hover:border-brand-accent hover:shadow-xl transition bg-white flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">Regularización Patrimonial</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Te asesoramos en cancelación de hipoteca, liberación de gravámenes, sucesiones intestamentarias y trámites administrativos para que tu inmueble pueda comercializarse legalmente.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/525567968001?text=Hola%20Tu%20Casa%20MX,%20necesito%20asesor%C3%ADa%20sobre%20regularizaci%C3%B3n%20de%20mi%20propiedad." target="_blank" class="text-emerald-600 font-bold text-sm flex items-center gap-2 hover:gap-3 transition">
+                        Hablar con un asesor <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO EN 4 PASOS -->
+    <section id="proceso" class="py-20 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-accent font-bold uppercase tracking-wider text-sm">Simple y Seguro</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">¿Cómo funciona nuestro proceso?</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white/5 border border-white/10 p-6 rounded-3xl">
+                    <div class="w-12 h-12 rounded-full bg-brand-accent text-white font-extrabold flex items-center justify-center text-lg mb-4">1</div>
+                    <h3 class="font-bold text-lg mb-2">Contacto y Datos</h3>
+                    <p class="text-sm text-slate-300">Nos compartes la ubicación y estatus general de tu vivienda por formulario o WhatsApp.</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 p-6 rounded-3xl">
+                    <div class="w-12 h-12 rounded-full bg-brand-accent text-white font-extrabold flex items-center justify-center text-lg mb-4">2</div>
+                    <h3 class="font-bold text-lg mb-2">Revisión y Visita</h3>
+                    <p class="text-sm text-slate-300">Revisamos el estatus del crédito/adeudos y realizamos una inspección física sin costo.</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 p-6 rounded-3xl">
+                    <div class="w-12 h-12 rounded-full bg-brand-accent text-white font-extrabold flex items-center justify-center text-lg mb-4">3</div>
+                    <h3 class="font-bold text-lg mb-2">Oferta Formal</h3>
+                    <p class="text-sm text-slate-300">Te presentamos una propuesta económica clara, descontando pasivos y detallando tu saldo a favor.</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 p-6 rounded-3xl">
+                    <div class="w-12 h-12 rounded-full bg-brand-accent text-white font-extrabold flex items-center justify-center text-lg mb-4">4</div>
+                    <h3 class="font-bold text-lg mb-2">Firma y Pago</h3>
+                    <p class="text-sm text-slate-300">Formalizamos ante Notario Público, liquidamos adeudos y recibes tu pago de forma segura.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO: ¿TIENES UN INMUEBLE? (Estilo Ubicantón conectado a WhatsApp) -->
+    <section id="tienes-inmueble" class="py-20 bg-brand-light">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid lg:grid-cols-12">
+                <!-- Columna info -->
+                <div class="lg:col-span-5 bg-brand-primary text-white p-8 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-orange-300 font-bold text-xs uppercase tracking-wider">Atención Directa</span>
+                        <h2 class="text-3xl font-extrabold mt-2 mb-4">¿Tienes un inmueble?</h2>
+                        <p class="text-slate-200 text-sm leading-relaxed mb-8">
+                            Déjanos los datos de tu propiedad y un especialista de <strong>Tu Casa MX</strong> se pondrá en contacto contigo hoy mismo para darte una solución a la medida.
+                        </p>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-brands fa-whatsapp text-brand-accent text-xl"></i>
+                                <span>+52 55 6796 8001</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-location-dot text-brand-accent text-xl"></i>
+                                <span>Ciudad de México y Área Metropolitana</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-brands fa-facebook text-brand-accent text-xl"></i>
+                                <a href="https://www.facebook.com/tu.casa.mx.5567968001" target="_blank" class="underline hover:text-orange-300">facebook.com/tu.casa.mx.5567968001</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-white/15">
+                        <p class="text-xs text-slate-300">Tus datos están protegidos y se utilizan únicamente para evaluar tu propiedad.</p>
+                    </div>
+                </div>
+
+                <!-- Columna Formulario -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <form id="propertyForm" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Nombre *</label>
+                                <input type="text" id="nombre" required placeholder="Tu nombre" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-accent focus:ring-2 focus:ring-orange-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="telefono" required placeholder="Ej. 55 1234 5678" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-accent focus:ring-2 focus:ring-orange-200 outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Alcaldía o Municipio *</label>
+                                <input type="text" id="ubicacion" required placeholder="Ej. Ecatepec, Iztapalapa, Tecámac..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-accent focus:ring-2 focus:ring-orange-200 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Situación del inmueble *</label>
+                                <select id="situacion" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-accent focus:ring-2 focus:ring-orange-200 outline-none text-sm bg-white">
+                                    <option value="Con adeudo Infonavit">Con adeudo Infonavit</option>
+                                    <option value="Pagada / Lista para vender">Pagada / Lista para vender</option>
+                                    <option value="Abandonada o por remodelar">Abandonada o por remodelar</option>
+                                    <option value="Intestado / Problema legal">Intestado / Problema legal</option>
+                                    <option value="Quiero comprar vivienda">Quiero comprar vivienda</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Comentarios adicionales</label>
+                            <textarea id="comentarios" rows="3" placeholder="Cuéntanos brevemente sobre la casa o departamento (m², recámaras, adeudo aproximado)..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-accent focus:ring-2 focus:ring-orange-200 outline-none text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-brand-accent hover:bg-brand-accentHover text-white font-bold py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Enviar información por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCACIÓN FINANCIERA / GUÍA INFONAVIT (Estilo Ubicantón) -->
+    <section id="educacion" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
+                <div>
+                    <span class="text-brand-accent font-bold uppercase tracking-wider text-sm">Educación Patrimonial</span>
+                    <h2 class="text-3xl font-extrabold text-brand-dark mt-1">Guía práctica Infonavit y Bienes Raíces</h2>
+                </div>
+                <a href="https://www.facebook.com/tu.casa.mx.5567968001" target="_blank" class="text-brand-accent font-bold text-sm mt-4 sm:mt-0 hover:underline">
+                    Más consejos en nuestro Facebook →
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="h-44 bg-slate-800 relative">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Adeudo Infonavit" class="w-full h-full object-cover opacity-85">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-accent uppercase">Créditos</span>
+                        <h3 class="font-bold text-lg text-brand-dark mt-1 mb-2">¿Se puede vender una casa si aún se debe al Infonavit?</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Sí es posible. Mediante una compraventa con cancelación simultánea de hipoteca, se liquida el saldo insoluto y el vendedor recibe el remanente.</p>
+                    </div>
+                </article>
+
+                <article class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="h-44 bg-slate-800 relative">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Remodelación" class="w-full h-full object-cover opacity-85">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-accent uppercase">Plusvalía</span>
+                        <h3 class="font-bold text-lg text-brand-dark mt-1 mb-2">¿Qué hacer si tengo una casa abandonada y no tengo para remodelarla?</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Evita que siga perdiendo valor o sea invadida. En Tu Casa MX adquirimos propiedades en su estado actual para rehabilitarlas por completo.</p>
+                    </div>
+                </article>
+
+                <article class="border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="h-44 bg-slate-800 relative">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Escrituras" class="w-full h-full object-cover opacity-85">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-accent uppercase">Trámites</span>
+                        <h3 class="font-bold text-lg text-brand-dark mt-1 mb-2">¿Qué hacer si ya terminaste de pagar tu crédito Infonavit?</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Recuerda tramitar tu Carta de Instrucción de Cancelación de Hipoteca para liberar el gravamen en el Registro Público de la Propiedad.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-dark text-slate-300 pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-9 h-9 rounded-lg bg-brand-accent flex items-center justify-center text-white font-extrabold">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+                        <span class="text-xl font-extrabold text-white">Tu Casa <span class="text-brand-accent">MX</span></span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Soluciones inmobiliarias especializadas en adquisición, saneamiento de créditos Infonavit y remodelación de vivienda en CDMX y Área Metropolitana.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#inicio" class="hover:text-brand-accent transition">Inicio</a></li>
+                        <li><a href="#nosotros" class="hover:text-brand-accent transition">Nosotros</a></li>
+                        <li><a href="#soluciones" class="hover:text-brand-accent transition">Soluciones</a></li>
+                        <li><a href="#tienes-inmueble" class="hover:text-brand-accent transition">¿Tienes un inmueble?</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contacto Directo</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-brand-accent"></i>
+                            <a href="https://wa.me/525567968001" target="_blank" class="hover:text-white">55 6796 8001</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-facebook text-brand-accent"></i>
+                            <a href="https://www.facebook.com/tu.casa.mx.5567968001" target="_blank" class="hover:text-white">Tu Casa MX en Facebook</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-brand-accent"></i>
+                            <span>CDMX y Estado de México</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; <span id="year"></span> Tu Casa MX. Todos los derechos reservados.</p>
+                <p class="mt-2 sm:mt-0">Operaciones con certeza jurídica y transparencia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/525567968001?text=Hola%20Tu%20Casa%20MX,%20vengo%20de%20su%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n." target="_blank" aria-label="WhatsApp Tu Casa MX" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS INTERACTIVOS -->
+    <script>
+        // Año dinámico en footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Menú móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Envío del formulario directamente a WhatsApp con datos estructurados
+        document.getElementById('propertyForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const telefono = document.getElementById('telefono').value.trim();
+            const ubicacion = document.getElementById('ubicacion').value.trim();
+            const situacion = document.getElementById('situacion').value;
+            const comentarios = document.getElementById('comentarios').value.trim();
+
+            const mensaje = `Hola *Tu Casa MX*, me gustaría recibir asesoría sobre mi inmueble:%0A%0A` +
+                            `*Nombre:* ${encodeURIComponent(nombre)}%0A` +
+                            `*Teléfono:* ${encodeURIComponent(telefono)}%0A` +
+                            `*Ubicación:* ${encodeURIComponent(ubicacion)}%0A` +
+                            `*Situación:* ${encodeURIComponent(situacion)}%0A` +
+                            `*Comentarios:* ${encodeURIComponent(comentarios || 'Sin comentarios adicionales')}`;
+
+            window.open(`https://wa.me/525567968001?text=${mensaje}`, '_blank');
+        });
+    </script>
+</body>
+</html>
